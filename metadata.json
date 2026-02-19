@@ -1,0 +1,7 @@
+{
+  "name": "Syllabus Tracker AI",
+  "description": "A smart syllabus management application that uses Gemini AI to parse course documents, extract key deadlines, and visualize academic progress.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
